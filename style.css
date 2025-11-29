@@ -1,0 +1,108 @@
+/* ===== GENERAL ===== */
+body {
+    font-family: "Inter", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #F4F6FA;
+    color: #1D1D1F;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #6C63FF, #00C6FF);
+    color: white;
+    padding: 90px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    transition: all 0.3s ease;
+}
+
+header.scrolled {
+    padding: 25px 20px;
+    background: linear-gradient(135deg, #5a53dd, #00a8dd);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    max-width: 950px;
+    margin: 90px auto;
+    padding: 0 20px;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    border-left: 6px solid #6C63FF;
+    padding-left: 12px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    margin-top: 20px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(108, 99, 255, 0.25);
+}
+
+/* ===== SKILLS GRID ===== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+}
+
+.skill-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.25s ease;
+}
+
+.skill-card:hover {
+    background: linear-gradient(135deg, #6C63FF, #00C6FF);
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* ===== CONTACT ===== */
+a {
+    color: #6C63FF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    color: #777;
+}
+
+/* ===== SCROLL ANIMATION ===== */
+.fade-in {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-in.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
